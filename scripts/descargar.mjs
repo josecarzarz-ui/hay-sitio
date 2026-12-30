@@ -1,6 +1,7 @@
 // Descarga los datos oficiales, comprueba que han llegado enteros y los guarda.
 // Si algo falla no toca los del día anterior y termina con error.
-import { rename, writeFile } from 'node:fs/promises';
+import { mkdir, rename, writeFile } from 'node:fs/promises';
+import { dirname } from 'node:path';
 import { setTimeout as esperar } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { leerFicha, sumarDias } from './calcular.mjs';
@@ -131,6 +132,7 @@ export async function descargar(servicio, ahora = new Date()) {
 
 export async function actualizar(servicio, archivo, ahora) {
   const datos = await descargar(servicio, ahora);
+  await mkdir(dirname(archivo), { recursive: true });
   await writeFile(`${archivo}.nuevo`, JSON.stringify(datos));
   await rename(`${archivo}.nuevo`, archivo);
   return datos;

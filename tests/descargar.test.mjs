@@ -152,6 +152,12 @@ test('si cambia el formato de las fichas, lo de ayer no se toca', async t => {
   assert.equal(await readFile(join(carpeta, 'datos.json'), 'utf8'), 'lo de ayer');
 });
 
+test('en una copia recién bajada, sin carpeta de datos, también se guardan', async t => {
+  const archivo = join(await mkdtemp(join(tmpdir(), 'contratos-')), 'datos', 'datos.json');
+  await actualizar(await servicioSimulado(t), archivo, AHORA);
+  assert.equal(JSON.parse(await readFile(archivo, 'utf8')).abiertos.length, 11);
+});
+
 test('con todo bien, los datos nuevos sustituyen a los de ayer', async t => {
   const carpeta = await conArchivo();
   await actualizar(await servicioSimulado(t), join(carpeta, 'datos.json'), AHORA);
