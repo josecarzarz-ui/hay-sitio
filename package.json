@@ -1,0 +1,11 @@
+{
+  "name": "hay-sitio",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "descargar": "node scripts/descargar.mjs",
+    "paginas": "node scripts/paginas.mjs"
+  }
+}
