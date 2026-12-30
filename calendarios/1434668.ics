@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1434668@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Plazo (23:59): Contratación de la asistencia técnica para la elab
+ oración y aprobación del plan integral de accesibilidad universal de Bea
+ sain
+DESCRIPTION:Ayuntamiento de Beasain\n41.322 € sin IVA\nSuelen presentars
+ e 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cam
+ biar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenido
+ s/anuncio_contratacion/expjaso770234/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770234/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

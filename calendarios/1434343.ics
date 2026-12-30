@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1434343@hay-sitio
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Plazo (23:59): Servicio de redacción de proyecto de ejecución de 
+ rehabilitación y mejora del bosque\, de los caminos\, del edificio de La 
+ Atalaya y de las infraestructuras del parque Lamuza y su entorno.
+DESCRIPTION:Ayuntamiento de Llodio\n47.000 € sin IVA\nSuelen presentarse
+  3 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede camb
+ iar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos
+ /anuncio_contratacion/expjaso765147/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso765147/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

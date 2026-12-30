@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1436811@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (10:00): Servicio Integral de Preparación\, manipulado\, ens
+ obrado\, puesta a disposición del distribuidor postal y control de las co
+ municaciones de Alokabide
+DESCRIPTION:ALOKABIDE - Sociedad de Alquiler S.A.\n60.409 € sin IVA\nSue
+ len presentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, po
+ rque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperf
+ i/es/contenidos/anuncio_contratacion/expjaso771728/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771728/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

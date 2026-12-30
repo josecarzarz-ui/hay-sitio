@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1435650@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (13:00): El servicio de edición y acabado de facturas y otro
+ s documentos
+DESCRIPTION:Consorcio de Aguas Bilbao Bizkaia\n192.600 € sin IVA\nNo hay
+  contratos parecidos en los dos últimos años. No sabemos cuántas empres
+ as suelen presentarse.\nComprueba el plazo en el anuncio oficial\, porque 
+ puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/
+ contenidos/anuncio_contratacion/expjaso772139/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso772139/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

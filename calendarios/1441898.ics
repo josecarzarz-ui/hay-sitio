@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1441898@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Plazo (12:00): Servicio de pintado y apriete de tornillería en tor
+ res de ITELAZPI\, SA
+DESCRIPTION:ITELAZPI\, S.A.\n360.000 € sin IVA\nSuele presentarse 1 empr
+ esa.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nht
+ tps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio
+ _contratacion/expjaso776767/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776767/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

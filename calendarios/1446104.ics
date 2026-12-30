@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1446104@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (23:59): Contratación del del servicio de conservación y ma
+ ntenimiento del césped natural del campo de fútbol de Urritxe\, en Amore
+ bieta-Etxano
+DESCRIPTION:Ayuntamiento de Amorebieta-Etxano\n62.449 € sin IVA\nSuelen 
+ presentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque
+  puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es
+ /contenidos/anuncio_contratacion/expjaso772078/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso772078/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

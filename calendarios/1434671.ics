@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1434671@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (23:59): Servicio de mantenimiento\, conservación\, reparaci
+ ón\, montaje y ampliación de las instalaciones de regulación del trafic
+ o en Errenteria.
+DESCRIPTION:Ayuntamiento de Errenteria\n99.174 € sin IVA\nSuelen present
+ arse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede 
+ cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conten
+ idos/anuncio_contratacion/expjaso771669/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771669/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

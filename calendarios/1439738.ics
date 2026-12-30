@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1439738@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (14:00): "Mantenimiento de los equipos de aire acondicionado 
+ de las estaciones fijas y móviles y del almacén de la Red de Control de 
+ la Calidad del Aire de la CAPV”.
+DESCRIPTION:Gobierno Vasco\n20.500 € sin IVA\nSuelen presentarse 2 empre
+ sas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nht
+ tps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio
+ _contratacion/expjaso767665/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso767665/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1440954@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Plazo (14:00): Servicio integral de puesta en marcha de un proyecto
+  integral de empleo\, formación e inserción laboral “Procedimientos b
+ ásicos en la atención al cliente y ecommerce” a impartir en el municip
+ io de Zumarraga
+DESCRIPTION:Ayuntamiento de Zumarraga\n41.381 € sin IVA\nSuele presentar
+ se 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cam
+ biar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenido
+ s/anuncio_contratacion/expjaso776879/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776879/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1435137@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (12:00): Servicio de diseño y despliegue de actuaciones de t
+ ransformación digital\, ingeniería y análisis de datos para el desplieg
+ ue y seguimiento de los objetivos de la estrategia de la red Ekoetxea
+DESCRIPTION:Sociedad Pública de Gestión Ambiental\, IHOBE\, S.A.\n95.000
+  € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el an
+ uncio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eu
+ s/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765253/es_do
+ c/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso765253/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

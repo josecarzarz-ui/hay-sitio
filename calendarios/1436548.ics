@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1436548@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (23:59): Asistencia técnica a la dirección de las obras del
+  Proyecto revisado de construcción del acondicionamiento\, de la ampliaci
+ ón de capacidad y mejora de la confluencia de la autopista AP-1 con la ca
+ lzada Madrid-Irún de la A-1 en el enlace de Armiñón.
+DESCRIPTION:Diputación Foral de Álava\n332.400 € sin IVA\nSuelen prese
+ ntarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque pued
+ e cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/cont
+ enidos/anuncio_contratacion/expjaso771735/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771735/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

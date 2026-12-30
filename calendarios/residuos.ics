@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio: Residuos\, agua y medio ambiente
+BEGIN:VEVENT
+UID:1437070@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (23:59): Servicio para la prerrecogida\, recogida y transport
+ e de los residuos urbanos de Gorliz
+DESCRIPTION:Ayuntamiento de Gorliz\n391.818 € sin IVA\nSuele presentarse
+  1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cambi
+ ar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/
+ anuncio_contratacion/expjaso757827/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso757827/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1439527@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Plazo (23:59): Recogida selectiva y transporte\, así como la gesti
+ ón del papel y cartón procedente de la recogida selectiva en los siete m
+ unicipios de la Mancomunidad de Servicios Uribe Kosta
+DESCRIPTION:Mancomunidad de Servicios de Uribe Kosta\n939.981 € sin IVA\
+ nSuele presentarse 1 empresa.\nComprueba el plazo en el anuncio oficial\, 
+ porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpepe
+ rfi/es/contenidos/anuncio_contratacion/expjaso772077/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso772077/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1429515@hay-sitio
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Plazo (12:00): Servicio de recogida selectiva\, transporte y tratam
+ iento de residuos de madera generados en las actividades económicas de lo
+ s municipios de Astigarraga\, Hernani\, Oiartzun y Usurbil
+DESCRIPTION:Garbitania Zero Zabor S.L.\n491.431 € sin IVA\nSuele present
+ arse 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede c
+ ambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conteni
+ dos/anuncio_contratacion/expjaso768009/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso768009/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1426057@hay-sitio
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (18:00): Servicio de asistencia técnica para la elaboración
+  del plan comarcal de clima y energía 2027-2031 de Urola Kosta
+DESCRIPTION:Mancomunidad Urola Kosta\n35.200 € sin IVA\nSuelen presentar
+ se 2 o 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque pued
+ e cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/cont
+ enidos/anuncio_contratacion/expjaso766576/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso766576/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1428439@hay-sitio
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Plazo (14:00): Asistencia técnica para la elaboración de propuest
+ as de informes\, estudios o dictámenes técnicos de afección al Patrimon
+ io Natural
+DESCRIPTION:Gobierno Vasco\n214.876 € sin IVA\nSuelen presentarse 3 empr
+ esas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nh
+ ttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunci
+ o_contratacion/expjaso765698/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso765698/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1435234@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (14:00): Asistencia técnica para elaborar y redactar un nuev
+ o Plan Director para la restauración y mejora de la conectividad de los e
+ spacios naturales en el entorno de la Bahía de Txingudi.
+DESCRIPTION:Gobierno Vasco\n120.000 € sin IVA\nSuelen presentarse 3 empr
+ esas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nh
+ ttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunci
+ o_contratacion/expjaso772092/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso772092/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1434616@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (14:00): Adjudicación de la concesión del uso y la gestión
+  de los centros de día de Bidania-Goiatz y Errezil
+DESCRIPTION:Mancomunidad Saiaz\n45.150 € sin IVA\nSolo hay 3 contratos p
+ arecidos en los dos últimos años. No sabemos cuántas empresas suelen pr
+ esentarse.\nComprueba el plazo en el anuncio oficial\, porque puede cambia
+ r.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/a
+ nuncio_contratacion/expjaso764616/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso764616/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1437699@hay-sitio
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (12:00): Gestión final de residuos peligrosos depositados po
+ r la ciudadanía en los centros de recogida selectiva (Garbigunes) que dis
+ pone Garbiker M.P. A.B.\, S.A distribuidos por Bizkaia
+DESCRIPTION:GARBIKER\n230.000 € sin IVA\nNo hay contratos parecidos en l
+ os dos últimos años. No sabemos cuántas empresas suelen presentarse.\nC
+ omprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhttps://w
+ ww.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contra
+ tacion/expgebizkaia3769721/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3769721/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

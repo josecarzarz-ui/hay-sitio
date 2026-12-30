@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De dónde salen los datos · Hay sitio</title>
+<meta name="description" content="Fuente, método y límites de los datos sobre contratos públicos en Euskadi.">
+<meta name="theme-color" content="#ffd21f">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<noscript><style>.con-js{display:none}</style></noscript>
+<script src="app.js" defer></script>
+</head>
+<body data-actualizado="2026-12-30T18:55">
+<svg hidden><symbol id="silla" viewBox="0 0 22 26"><path d="M3 2h5v11h11v11h-5v-6H8v6H3z"/></symbol></svg>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+<div class="ancho">
+<a class="marca" href="index.html"><svg class="sillas" viewBox="0 0 23 26" aria-hidden="true"><use href="#silla" x="0" width="22" height="26"/></svg>Hay sitio</a>
+<nav>
+<a href="index.html">Contratos</a>
+<a href="precios.html">Precios</a>
+<a href="datos.html" aria-current="page">Sobre los datos</a>
+</nav>
+</div>
+</header>
+<main id="contenido">
+<div class="frente">
+<div class="ancho">
+<h1>De dónde salen los datos</h1>
+
+</div>
+</div>
+<div class="ancho">
+<p class="viejo" id="viejo" hidden>Estos datos tienen varios días. Puede faltar algún contrato nuevo.</p>
+<section class="texto">
+<h2>Fuente</h2>
+<p>Todo sale de <a href="https://opendata.euskadi.eus/api-procurements">Open Data Euskadi</a>, el servicio de datos abiertos del Gobierno Vasco, y de los <a href="https://www.contratacion.euskadi.eus/">anuncios oficiales</a>. Se usan con licencia CC BY 4.0. Al pie de cada página pone cuándo se actualizaron.</p>
+<p>Los títulos y los importes son los que publica cada organismo. Los importes se redondean al euro.</p>
+</section>
+<section class="texto">
+<h2>Qué contratos salen</h2>
+<p>Contratos de servicios con convocatoria abierta, simplificada o simplificada abreviada.</p>
+<p>No están las obras, los suministros, los contratos menores, los negociados sin anuncio ni los de la Administración del Estado.</p>
+</section>
+<section class="texto">
+<h2>Cuántas empresas suelen presentarse</h2>
+<p>Para cada contrato abierto buscamos los anunciados en los dos últimos años con el mismo tipo de trabajo: las tres primeras cifras del CPV, el código europeo que clasifica los contratos.</p>
+<p>Si el mismo organismo tiene 12 o más, usamos solo esos. Si no, los de toda Euskadi. Con menos de 12 no damos ninguna cifra.</p>
+<p>Las sillas negras son la mediana: la mitad de esos contratos tuvo ese número de empresas o menos.</p>
+</section>
+<section class="texto">
+<h2>¿Acierta el orden?</h2>
+<p>Lo probamos el 30 de diciembre de 2026 con 934 contratos anunciados desde mayo, ordenándolos solo con lo que se sabía antes.</p>
+<p>En el cuarto de arriba de la lista, 55 de cada 100 tuvieron una sola empresa. En el de abajo, 26 de cada 100. Orienta, pero no adivina.</p>
+</section>
+<section class="texto">
+<h2>Qué puede fallar</h2>
+<p>Comparamos 69 contratos con su anuncio. En 62 coincidía el número de empresas y en 7 el anuncio enseñaba más. Los porcentajes de una sola empresa pueden salir algo altos.</p>
+<p>En los contratos por lotes, el número de empresas es el de todos los lotes juntos. En cada lote suele haber menos.</p>
+<p>La rebaja solo se calcula cuando el anuncio acabó en un único contrato y se publicaron los dos importes.</p>
+<p>Un plazo puede cambiar después de la última actualización. Vale el del anuncio oficial.</p>
+<p>Si ves un error, avisa en la <a href="https://github.com/josecarzarz-ui/hay-sitio/issues">página del proyecto en GitHub</a>. Hace falta una cuenta, que es gratuita.</p>
+</section>
+<section class="texto">
+<h2>Privacidad</h2>
+<p>No hay cookies, registro ni estadísticas de visitas. Los filtros funcionan dentro de tu navegador y no envían nada.</p>
+<p>La web está alojada en GitHub, que guarda por seguridad la dirección IP de cada visita. Quien hace esta web no la ve. Lo explica la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>.</p>
+<p>No se publican nombres de empresas ganadoras ni de personas.</p>
+</section>
+<section class="texto">
+<h2>Inteligencia artificial</h2>
+<p>El código y los textos los ha escrito Claude, una inteligencia artificial de Anthropic, a partir de las decisiones de una persona. En los cálculos no interviene: son recuentos, medianas y porcentajes que cualquiera puede repetir.</p>
+</section>
+</div>
+</main>
+<footer>
+<div class="ancho">
+<p>Datos de <a href="https://opendata.euskadi.eus/">Open Data Euskadi</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Actualizados el 30 de diciembre de 2026 a las 18:55.</p>
+<p>Esta web es independiente. No es del Gobierno Vasco.</p>
+</div>
+</footer>
+</body>
+</html>

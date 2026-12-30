@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio: Transporte\, mensajería y viajes
+BEGIN:VEVENT
+UID:1436550@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (23:59): Servicio público de transporte urbano de Errenteria
+DESCRIPTION:Ayuntamiento de Errenteria\n1.591.622 € sin IVA\nSuele prese
+ ntarse 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso771977/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771977/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1443753@hay-sitio
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (13:30): Servicio de transporte urbano de viajeros y viajeras
+  en el término municipal de Astigarragaua kontratatzea
+DESCRIPTION:Ayuntamiento de Astigarraga\n1.087.827 € sin IVA\nSuele pres
+ entarse 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque pued
+ e cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/cont
+ enidos/anuncio_contratacion/expjaso776928/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776928/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1446154@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (13:00): Servicio de atención y de visitas guiadas a los vis
+ itantes que se ofrecen en el Laboratorium
+DESCRIPTION:Ayuntamiento de Bergara\n71.379 € sin IVA\nSuelen presentars
+ e 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cam
+ biar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenido
+ s/anuncio_contratacion/expjaso766061/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso766061/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1434674@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (14:00): Contratación del servicio de agencia de viajes para
+  el personal de UNIBASQ (Agencia de Calidad del Sistema Universitario Vasc
+ o) y las personas externas a la Agencia que colaboran con ella tanto en lo
+ s programas de evaluación como en sus diferentes órganos.
+DESCRIPTION:Agencia de Calidad del Sistema Universitario Vasco\n140.000 
+ € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anun
+ cio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/
+ webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771764/es_doc/
+ index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771764/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1436791@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Plazo (13:00): Prestación de servicios de transporte de material e
+  instrumentos para actuaciones de la Banda Municipal de Música de Barakal
+ do 2027
+DESCRIPTION:Ayuntamiento de Barakaldo\n33.363 € sin IVA\nSolo hay 11 con
+ tratos parecidos en los dos últimos años. No sabemos cuántas empresas s
+ uelen presentarse.\nComprueba el plazo en el anuncio oficial\, porque pued
+ e cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/cont
+ enidos/anuncio_contratacion/expjaso772002/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso772002/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1433327@hay-sitio
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (08:00): Servicio de peonaje y transporte en los centros educ
+ ativos dependientes del Departamento de Educación.
+DESCRIPTION:Gobierno Vasco\n619.835 € sin IVA\nSolo hay 10 contratos par
+ ecidos en los dos últimos años. No sabemos cuántas empresas suelen pres
+ entarse.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.
+ \nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anu
+ ncio_contratacion/expjaso769356/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso769356/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1434657@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (14:00): Servicio de gestión del préstamo de material a aso
+ ciaciones
+DESCRIPTION:Ayuntamiento de Vitoria-Gasteiz\n146.100 € sin IVA\nSolo hay
+  10 contratos parecidos en los dos últimos años. No sabemos cuántas emp
+ resas suelen presentarse.\nComprueba el plazo en el anuncio oficial\, porq
+ ue puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/
+ es/contenidos/anuncio_contratacion/expjaso767684/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso767684/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

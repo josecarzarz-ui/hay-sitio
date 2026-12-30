@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1440773@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (23:59): Asistencia técnica especializada de apoyo al Instit
+ uto Foral de Bienestar Social en el ejercicio del control de subvenciones 
+ directas incluidas en el capítulo IV del presupuesto del IFBS del ejercic
+ io 2026 a través de convenios de colaboración y ayudas nominativas.
+DESCRIPTION:Instituto Foral de Bienestar Social\n69.200 € sin IVA\nSuele
+ n presentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porq
+ ue puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/
+ es/contenidos/anuncio_contratacion/expjaso776856/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776856/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

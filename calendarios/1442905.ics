@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442905@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (11:00): Servicio de prevención ajeno de riesgos laborales e
+ n las especialidades preventivas de higiene industrial y asistencia técni
+ ca (LOTE 1) y de medicina del trabajo (LOTE 2)
+DESCRIPTION:Taller Usoa Lantegia\, S.A.U.\n47.150 € sin IVA\nSuele prese
+ ntarse 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso777001/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso777001/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

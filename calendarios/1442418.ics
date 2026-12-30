@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442418@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Plazo (16:00): Servicios de telecomunicaciones para la Asociación 
+ BC3 Basque Centre For Climate Change-Klima Aldaketa Ikergai
+DESCRIPTION:BC3 Basque Centre for Climate Change\n24.800 € sin IVA\nSuel
+ en presentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, por
+ que puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi
+ /es/contenidos/anuncio_contratacion/expjaso776794/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776794/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

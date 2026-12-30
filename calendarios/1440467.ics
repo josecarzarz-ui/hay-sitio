@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1440467@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Plazo (13:00): Plataforma corporativa para la gestión\, digitaliza
+ ción y automatización de procesos de EITB y servicios asociados de impla
+ ntación\, soporte\, mantenimiento y evolución.
+DESCRIPTION:Grupo Euskal Irrati Telebista\n715.064 € sin IVA\nSuelen pre
+ sentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque pu
+ ede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/co
+ ntenidos/anuncio_contratacion/expjaso776773/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776773/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

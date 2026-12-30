@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1443354@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (23:59): Servicio de acompañamiento y facilitación de equip
+ os para llevar a cabo un proceso de transformación cultural de BADESA\, S
+ AU\, orientado a los principios de la nueva cultura organizativa
+DESCRIPTION:Badesa\, S.A.\n34.500 € sin IVA\nSuelen presentarse 2 empres
+ as.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhtt
+ ps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_
+ contratacion/expjaso771849/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771849/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

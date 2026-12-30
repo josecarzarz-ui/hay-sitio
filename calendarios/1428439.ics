@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1428439@hay-sitio
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Plazo (14:00): Asistencia técnica para la elaboración de propuest
+ as de informes\, estudios o dictámenes técnicos de afección al Patrimon
+ io Natural
+DESCRIPTION:Gobierno Vasco\n214.876 € sin IVA\nSuelen presentarse 3 empr
+ esas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nh
+ ttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunci
+ o_contratacion/expjaso765698/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso765698/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

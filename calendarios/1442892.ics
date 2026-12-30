@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442892@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo (10:00): Proyecto de ejecución y dirección facultativa de l
+ as obras de ampliación del CEIP AMASSORRAIN IKASTOLA HLHI de Donostia (Gi
+ puzkoa)
+DESCRIPTION:Gobierno Vasco\n380.000 € sin IVA\nSuelen presentarse 5 empr
+ esas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nh
+ ttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunci
+ o_contratacion/expjaso770215/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770215/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

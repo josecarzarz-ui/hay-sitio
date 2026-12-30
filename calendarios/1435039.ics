@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1435039@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo (13:00): Servicio de gestión telefónica del Consorcio de Ag
+ uas Bilbao Bizkaia
+DESCRIPTION:Consorcio de Aguas Bilbao Bizkaia\n2.048.000 € sin IVA\nSuel
+ en presentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, por
+ que puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi
+ /es/contenidos/anuncio_contratacion/expjaso771795/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771795/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

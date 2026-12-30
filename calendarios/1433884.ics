@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1433884@hay-sitio
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo (12:00): Adquisición y mantenimiento de sillas de trabajo t
+ écnicas para los puestos de trabajo de Ihobe
+DESCRIPTION:Sociedad Pública de Gestión Ambiental\, IHOBE\, S.A.\n56.000
+  € sin IVA\nSolo hay 3 contratos parecidos en los dos últimos años. N
+ o sabemos cuántas empresas suelen presentarse.\nComprueba el plazo en el 
+ anuncio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.
+ eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770249/es_
+ doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770249/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

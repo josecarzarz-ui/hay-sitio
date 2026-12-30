@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1446302@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Plazo (medianoche): Servicio para adolescentes del municipio de Esk
+ oriatza. (GAZTELEKU)
+DESCRIPTION:Ayuntamiento de Eskoriatza\n68.370 € sin IVA\nSuelen present
+ arse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede 
+ cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conten
+ idos/anuncio_contratacion/expjaso776860/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776860/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

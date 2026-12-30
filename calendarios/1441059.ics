@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1441059@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (10:00): Acuerdo marco para los servicios de formación para 
+ el empleo en el ámbito marítimo-pesquero.
+DESCRIPTION:HAZI Desarrollo Rural Litoral y Alimentario\n600.000 € sin I
+ VA\nSuele presentarse 1 empresa.\nComprueba el plazo en el anuncio oficial
+ \, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kp
+ eperfi/es/contenidos/anuncio_contratacion/expjaso776853/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776853/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

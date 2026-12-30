@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1434657@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (14:00): Servicio de gestión del préstamo de material a aso
+ ciaciones
+DESCRIPTION:Ayuntamiento de Vitoria-Gasteiz\n146.100 € sin IVA\nSolo hay
+  10 contratos parecidos en los dos últimos años. No sabemos cuántas emp
+ resas suelen presentarse.\nComprueba el plazo en el anuncio oficial\, porq
+ ue puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/
+ es/contenidos/anuncio_contratacion/expjaso767684/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso767684/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

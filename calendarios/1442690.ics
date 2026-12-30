@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442690@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (13:00): Contratación de Seguro de vida y accidentes para EJ
+ IE
+DESCRIPTION:EJIE\, S.A. - Sociedad Informática del Gobierno Vasco\n50.000
+  € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el an
+ uncio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eu
+ s/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776948/es_do
+ c/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776948/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

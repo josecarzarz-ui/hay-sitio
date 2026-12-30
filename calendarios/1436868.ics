@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1436868@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (23:59): Asistencia técnica para la evaluación del V Plan F
+ oral para la Igualdad de Mujeres y Hombres de Álava 2022-2026 y para real
+ izar el diagnóstico y la redacción del VI Plan Foral para la Igualdad de
+  Mujeres y Hombres de Álava 2027-2031
+DESCRIPTION:Diputación Foral de Álava\n50.000 € sin IVA\nSuelen presen
+ tarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso768169/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso768169/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

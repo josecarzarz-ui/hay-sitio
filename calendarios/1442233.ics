@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442233@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (08:30): El objeto del contrato es la contratación de un ser
+ vicio especializado para el diseño y puesta en marcha de un sistema rigur
+ oso\, repetible y sostenible de medición del impacto de los medios de com
+ unicación en euskera. El sistema deberá medir el impacto de estos medios
+  de comunicación en la sociedad vasca y\, en particular\, su contribució
+ n a la normalización y uso del euskera. Asimismo\, deberá identificar su
+ s fortalezas y debilidades.
+DESCRIPTION:Gobierno Vasco\n102.479 € sin IVA\nSuelen presentarse 3 empr
+ esas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nh
+ ttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunci
+ o_contratacion/expjaso770152/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770152/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

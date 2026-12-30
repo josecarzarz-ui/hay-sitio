@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1446276@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (23:59): Servicio de limpieza de los edificios e instalacione
+ s dependientes de la Diputación Foral de Álava incluidas en el Pliego de
+  Prescripciones Técnicas
+DESCRIPTION:Diputación Foral de Álava\n3.226.123 € sin IVA\nSuelen pre
+ sentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque pu
+ ede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/co
+ ntenidos/anuncio_contratacion/expjaso765310/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso765310/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

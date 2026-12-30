@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1440650@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo (23:59): Servicio de redacción del Proyecto de rehabilitaci
+ ón del Canal Bajo. Tramo C0-C2.
+DESCRIPTION:AGASA\n131.248 € sin IVA\nSuelen presentarse 2 empresas.\nCo
+ mprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhttps://ww
+ w.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contrat
+ acion/expjaso774010/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso774010/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1435581@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo (12:00): Prestación del servicio de Centro de día -modelo e
+ txeTIC- destinado a personas en situación de dependencia y un servicio de
+  apoyo para la permanencia en el hogar\, en el centro foral ETXEBARRI\, si
+ tuado en la calle Amamen eta aititeen\, 2 en Etxebarri
+DESCRIPTION:AZPIEGITURAK\, S.A.M.P.\n1.998.825 € sin IVA\nSuelen present
+ arse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede 
+ cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conten
+ idos/anuncio_contratacion/expgebizkaia3769199/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3769199/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

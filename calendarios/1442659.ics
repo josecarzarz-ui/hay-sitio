@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442659@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Plazo (23:50): Servicios de gestión contable del área de Economí
+ a y Finanzas de la Entidad Pública Empresarial Donostia Kultura\, Victori
+ a Eugenia Antzokia\, S.A. y San Telmo Museoa\, S.A.
+DESCRIPTION:Donostia Kultura\n51.600 € sin IVA\nSuelen presentarse 2 emp
+ resas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\n
+ https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunc
+ io_contratacion/expjaso776977/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776977/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

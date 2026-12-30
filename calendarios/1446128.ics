@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1446128@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Plazo (16:00): Servicios de redacción de proyectos y otros estudio
+ s técnicos complementarios\, así como la dirección de las obras corresp
+ ondientes al nuevo parque de bomberos de Aritzeta (Usurbil).
+DESCRIPTION:Diputación Foral de Gipuzkoa\n743.760 € sin IVA\nSuelen pre
+ sentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque pu
+ ede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/co
+ ntenidos/anuncio_contratacion/expjaso776918/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776918/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

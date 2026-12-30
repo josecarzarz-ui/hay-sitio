@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio: Cursos y formación
+BEGIN:VEVENT
+UID:1434929@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Plazo (12:00): Asistencia técnica para la realización del program
+ a de coeducación dirigido a la comunidad escolar de los centros escolares
+  de Tolosa
+DESCRIPTION:Ayuntamiento de Tolosa\n84.522 € sin IVA\nSuele presentarse 
+ 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cambia
+ r.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/a
+ nuncio_contratacion/expjaso772043/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso772043/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1440048@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (14:00): Licitación del contrato de servicios para la gesti
+ ón de Arratiako Musika Eskola
+DESCRIPTION:Ayuntamiento de Artea\n721.000 € sin IVA\nSuele presentarse 
+ 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cambia
+ r.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/a
+ nuncio_contratacion/expgebizkaia3772242/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3772242/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1440003@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Plazo (12:00): Servicio de coordinación\, formación\, acompañami
+ ento y orientación laboral del proyecto de peones y peonas multifuncional
+ es para la conservación y mejora de espacios públicos de Etxebarri
+DESCRIPTION:Ayuntamiento de Etxebarri\n13.192 € sin IVA\nSuele presentar
+ se 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cam
+ biar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenido
+ s/anuncio_contratacion/expjaso774000/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso774000/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1439835@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Plazo (14:00): Contratación de personal docente al objeto de la ej
+ ecución de las distintas acciones formativas a impartir en los centros pe
+ nitenciarios de Bizkaia y Gipuzkoa\, dentro del encargo de Lanbide al ente
+  público Aukerak\, Agencia Vasca de Reinserción Social en el primer seme
+ stre de 2027.
+DESCRIPTION:AUKERAK - Agencia Vasca de Reinserción Social\n23.212 € sin
+  IVA\nSuele presentarse 1 empresa.\nComprueba el plazo en el anuncio ofici
+ al\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-
+ kpeperfi/es/contenidos/anuncio_contratacion/expjaso773961/es_doc/index.htm
+ l
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso773961/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1432440@hay-sitio
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (12:00): Diseño y ejecución del programa Emakunderen Berdin
+ tasun Eskola – EBE durante los años 2027 y 2028
+DESCRIPTION:Gobierno Vasco\n360.000 € sin IVA\nSuele presentarse 1 empre
+ sa.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhtt
+ ps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_
+ contratacion/expjaso770342/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770342/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442221@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (23:59): Atención y dinamización del Museo Flyschenea del G
+ eoparque de la Costa Vasca en Zumaia.
+DESCRIPTION:Gipuzkoanatura Fundazioa\n123.285 € sin IVA\nSuele presentar
+ se 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cam
+ biar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenido
+ s/anuncio_contratacion/expjaso763120/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso763120/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1439815@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (12:00): Contratación de servicio de desarrollo\, dinamizaci
+ ón y gestión académica de contenidos educativos online en Osasun Eskola
+  +
+DESCRIPTION:OSAKIDETZA - Servicio Vasco de Salud\n200.000 € sin IVA\nSue
+ le presentarse 1 empresa.\nComprueba el plazo en el anuncio oficial\, porq
+ ue puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/
+ es/contenidos/anuncio_contratacion/exposakisap2026001706/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/exposakisap2026001706/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1440954@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Plazo (14:00): Servicio integral de puesta en marcha de un proyecto
+  integral de empleo\, formación e inserción laboral “Procedimientos b
+ ásicos en la atención al cliente y ecommerce” a impartir en el municip
+ io de Zumarraga
+DESCRIPTION:Ayuntamiento de Zumarraga\n41.381 € sin IVA\nSuele presentar
+ se 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cam
+ biar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenido
+ s/anuncio_contratacion/expjaso776879/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776879/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1441059@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (10:00): Acuerdo marco para los servicios de formación para 
+ el empleo en el ámbito marítimo-pesquero.
+DESCRIPTION:HAZI Desarrollo Rural Litoral y Alimentario\n600.000 € sin I
+ VA\nSuele presentarse 1 empresa.\nComprueba el plazo en el anuncio oficial
+ \, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kp
+ eperfi/es/contenidos/anuncio_contratacion/expjaso776853/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776853/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

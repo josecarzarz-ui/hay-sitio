@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1439432@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Plazo (14:00): Redacción del proyecto\, control arqueológico y di
+ rección facultativa de las obras para la rehabilitación del edificio Cas
+ a de Valle\, en Artekale 16 de Artziniega\, con destino a viviendas social
+ es en alquiler.
+DESCRIPTION:Ayuntamiento de Artziniega\n174.280 € sin IVA\nSuelen presen
+ tarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso768100/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso768100/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

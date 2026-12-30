@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio: Seguros
+BEGIN:VEVENT
+UID:1442701@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (12:30): Contratación de seguros de riesgos materiales 2027
+DESCRIPTION:EJIE\, S.A. - Sociedad Informática del Gobierno Vasco\n25.000
+  € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el an
+ uncio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eu
+ s/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776930/es_do
+ c/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776930/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442690@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (13:00): Contratación de Seguro de vida y accidentes para EJ
+ IE
+DESCRIPTION:EJIE\, S.A. - Sociedad Informática del Gobierno Vasco\n50.000
+  € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el an
+ uncio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eu
+ s/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776948/es_do
+ c/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776948/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1446295@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (15:00): Contratación de determinadas pólizas privadas de s
+ eguros
+DESCRIPTION:Fundación Donostia International Physics Center\n84.407 € s
+ in IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anuncio o
+ ficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkp
+ e00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777074/es_doc/index
+ .html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso777074/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1441902@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Plazo (23:59): Pólizas de seguro de responsabilidad civil y patrim
+ onial y contra todo riesgo de pérdida y daños materiales del Ayuntamient
+ o de Balmaseda
+DESCRIPTION:Ayuntamiento de Balmaseda\n154.000 € sin IVA\nSuelen present
+ arse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede 
+ cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conten
+ idos/anuncio_contratacion/expjaso776850/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776850/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1444329@hay-sitio
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Plazo (14:00): Contratación de diversas pólizas de seguro para EU
+ SKALMET – Agencia Vasca de Meteorología\, S.A. (Lote 1: Seguro de Respo
+ nsabilidad Civil General y Profesional\; Lote 2: Seguro colectivo de Vida 
+ y Accidentes del personal)
+DESCRIPTION:EUSKALMET-Agencia Vasca de Meteorología\, S.A.\n26.500 € si
+ n IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anuncio of
+ icial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe
+ 00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777023/es_doc/index.
+ html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso777023/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

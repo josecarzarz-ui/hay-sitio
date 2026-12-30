@@ -1,0 +1,409 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio: Asesoría\, consultoría y estudios
+BEGIN:VEVENT
+UID:1435333@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (08:30): Asistencia técnica al Observatorio Vasco de la Cult
+ ura del año 2027
+DESCRIPTION:Gobierno Vasco\n99.174 € sin IVA\nSuelen presentarse 2 empre
+ sas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nht
+ tps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio
+ _contratacion/expjaso772027/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso772027/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1444323@hay-sitio
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (23:59): Servicio de puesta a disposición de personal eventu
+ al para cubrir las necesidades temporales y puntuales del Museo
+DESCRIPTION:Fundación Museo de Bellas Artes de Bilbao\n139.000 € sin IV
+ A\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anuncio oficia
+ l\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-k
+ peperfi/es/contenidos/anuncio_contratacion/expjaso777024/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso777024/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1436868@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (23:59): Asistencia técnica para la evaluación del V Plan F
+ oral para la Igualdad de Mujeres y Hombres de Álava 2022-2026 y para real
+ izar el diagnóstico y la redacción del VI Plan Foral para la Igualdad de
+  Mujeres y Hombres de Álava 2027-2031
+DESCRIPTION:Diputación Foral de Álava\n50.000 € sin IVA\nSuelen presen
+ tarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso768169/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso768169/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1435522@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Plazo (23:59): Servicio de asesoría legal para el servicio social 
+ de base del municipio de getxo
+DESCRIPTION:Ayuntamiento de Getxo\n32.400 € sin IVA\nSuelen presentarse 
+ 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cambi
+ ar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/
+ anuncio_contratacion/expgegetxo1006579/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgegetxo1006579/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1431863@hay-sitio
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Plazo (13:00): Servicio de asistencia jurídica para Ihobe\, S.A.
+DESCRIPTION:Sociedad Pública de Gestión Ambiental\, IHOBE\, S.A.\n50.000
+  € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el an
+ uncio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eu
+ s/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso755433/es_do
+ c/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso755433/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442747@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (11:30): Asistencia legal en reporte y elaboración EINF EJIE
+  2026
+DESCRIPTION:EJIE\, S.A. - Sociedad Informática del Gobierno Vasco\n5900 
+ € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anun
+ cio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/
+ webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776846/es_doc/
+ index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776846/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442716@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (12:00): Contratación certificación conforme a Verificació
+ n Información no Financiera Ley 11/2018
+DESCRIPTION:EJIE\, S.A. - Sociedad Informática del Gobierno Vasco\n4000 
+ € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anun
+ cio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/
+ webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776929/es_doc/
+ index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776929/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1432306@hay-sitio
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (13:00): Servicio de asesoramiento permanente a la Dirección
+  General en el área laboral y sus relaciones con el Comité de empresa y 
+ las Secciones Sindicales.
+DESCRIPTION:LANTIK\n50.000 € sin IVA\nSuelen presentarse 2 empresas.\nCo
+ mprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhttps://ww
+ w.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contrat
+ acion/expgebizkaia3756396/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3756396/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442659@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Plazo (23:50): Servicios de gestión contable del área de Economí
+ a y Finanzas de la Entidad Pública Empresarial Donostia Kultura\, Victori
+ a Eugenia Antzokia\, S.A. y San Telmo Museoa\, S.A.
+DESCRIPTION:Donostia Kultura\n51.600 € sin IVA\nSuelen presentarse 2 emp
+ resas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\n
+ https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunc
+ io_contratacion/expjaso776977/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776977/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1432093@hay-sitio
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (13:00): Contrato de Auditoría del Sistema de Gestión Ambie
+ ntal (EMAS III 1221/2009\, 1505/2017 y 2026/2018) y del Sistema de Gestió
+ n de la Calidad (ISO 9001:2015\, ISO 9001:2026) del Grupo Azpilur
+DESCRIPTION:AZPILUR EUSKADI\, S.A.M.P.\n136.212 € sin IVA\nSuelen presen
+ tarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso770290/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770290/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1432024@hay-sitio
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (10:00): Contratación de una entidad certificadora/verificad
+ ora externa para ISO 9001 y registro EMAS
+DESCRIPTION:VISESA - Vivienda y Suelo de Euskadi\, S.A.\n11.000 € sin IV
+ A\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anuncio oficia
+ l\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-k
+ peperfi/es/contenidos/anuncio_contratacion/expjaso770211/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770211/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1440773@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (23:59): Asistencia técnica especializada de apoyo al Instit
+ uto Foral de Bienestar Social en el ejercicio del control de subvenciones 
+ directas incluidas en el capítulo IV del presupuesto del IFBS del ejercic
+ io 2026 a través de convenios de colaboración y ayudas nominativas.
+DESCRIPTION:Instituto Foral de Bienestar Social\n69.200 € sin IVA\nSuele
+ n presentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porq
+ ue puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/
+ es/contenidos/anuncio_contratacion/expjaso776856/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776856/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1430236@hay-sitio
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Plazo (23:59): Asistencia técnica y auditoría de calidad del serv
+ icio de limpieza para los edificios e instalaciones dependientes de la Dip
+ utación Foral de Álava
+DESCRIPTION:Diputación Foral de Álava\n72.750 € sin IVA\nSuelen presen
+ tarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso767012/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso767012/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1423492@hay-sitio
+DTSTAMP:20261122T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (10:00): Servicios de apoyo en la evaluación de proyectos de
+  los programas de ayuda del área de Promoción Industrial y Digitalizaci
+ ón
+DESCRIPTION:SPRI-Agencia Vasca de Desarrollo Empresarial\n307.500 € sin 
+ IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anuncio ofic
+ ial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00
+ -kpeperfi/es/contenidos/anuncio_contratacion/expjaso765652/es_doc/index.ht
+ ml
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso765652/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1443354@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (23:59): Servicio de acompañamiento y facilitación de equip
+ os para llevar a cabo un proceso de transformación cultural de BADESA\, S
+ AU\, orientado a los principios de la nueva cultura organizativa
+DESCRIPTION:Badesa\, S.A.\n34.500 € sin IVA\nSuelen presentarse 2 empres
+ as.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhtt
+ ps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_
+ contratacion/expjaso771849/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771849/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442544@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (23:59): Servicio de secretaría técnica para la Estrategia 
+ Vasca de Ciberseguridad
+DESCRIPTION:Agencia Vasca de Ciberseguridad (Cyberzaintza)\n91.000 € sin
+  IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anuncio ofi
+ cial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe0
+ 0-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776755/es_doc/index.h
+ tml
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776755/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1446093@hay-sitio
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (13:00): Servicio de gestión integral del sistema de cartas 
+ de servicios municipal.
+DESCRIPTION:Ayuntamiento de Bilbao\n181.818 € sin IVA\nSuelen presentars
+ e 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cam
+ biar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenido
+ s/anuncio_contratacion/expjaso768172/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso768172/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1440060@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (12:00): Diseño\, gestión y ejecución de la nueva hoja de 
+ ruta del Pacto de País por la igualdad y vidas libres de violencia contra
+  las mujeres\, para el período 2027-2030\, así como su estrategia de imp
+ lementación y comunicación anual.
+DESCRIPTION:Gobierno Vasco\n80.040 € sin IVA\nSuelen presentarse 2 o 3 e
+ mpresas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.
+ \nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anu
+ ncio_contratacion/expjaso776769/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776769/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1432397@hay-sitio
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Plazo (12:00): Asesoramiento y formación para la implantación de 
+ un modelo de gestión pública avanzada en la Administración de Justicia 
+ de Euskadi
+DESCRIPTION:Gobierno Vasco\n57.851 € sin IVA\nSuelen presentarse 2 o 3 e
+ mpresas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.
+ \nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anu
+ ncio_contratacion/expjaso770331/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770331/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1440059@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Plazo (09:30): Prestación de los servicios de asistencia técnica 
+ especializada necesarios para el desarrollo\, la coordinación\, la comuni
+ cación\, la evaluación y el despliegue territorial del proyecto “Euska
+ ra Aisialdian”\, impulsado en el periodo 2027-2028.
+DESCRIPTION:Gobierno Vasco\n2.165.500 € sin IVA\nSuelen presentarse 2 o 
+ 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cambi
+ ar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/
+ anuncio_contratacion/expjaso771837/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771837/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1446155@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Plazo (10:00): Asistencia técnica para apoyar al Gobierno Vasco en
+  el diagnóstico\, definición y planificación del sistema BABES como evo
+ lución del sistema vasco de atención de emergencias
+DESCRIPTION:Gobierno Vasco\n994.750 € sin IVA\nSuelen presentarse 2 o 3 
+ empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar
+ .\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776922/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776922/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1435257@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Plazo (12:00): El objeto del contrato es la prestación de servicio
+ s de asesoramiento y asistencia técnica para la promoción del euskera en
+  el sector comercial de la Comunidad Autónoma de Euskadi\, en el marco de
+  la estrategia «LANera»\, para su desarrollo durante el periodo 2027-202
+ 9.
+DESCRIPTION:Gobierno Vasco\n1.487.603 € sin IVA\nSuelen presentarse 2 o 
+ 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cambi
+ ar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/
+ anuncio_contratacion/expjaso770251/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770251/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1436995@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (12:00): Servicios Profesionales de selección de personal la
+ boral de la sociedad Garbiker M.P. A.B.\, S.A.
+DESCRIPTION:GARBIKER\n105.000 € sin IVA\nSuelen presentarse 3 empresas.\
+ nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhttps:/
+ /www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_cont
+ ratacion/expgebizkaia3775268/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3775268/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1432180@hay-sitio
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (12:00): Suministro\, en regimen de renting\, de cuatro furgo
+ netas eléctricas y una furgoneta híbrida para Euskotren
+DESCRIPTION:Eusko Trenbideak Ferrocarriles Vascos\, S.A.\n175.200 € sin 
+ IVA\nSolo hay 5 contratos parecidos en los dos últimos años. No sabemos 
+ cuántas empresas suelen presentarse.\nComprueba el plazo en el anuncio of
+ icial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe
+ 00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770079/es_doc/index.
+ html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770079/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1446198@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (12:00): Contratación de los servicios profesionales de gest
+ ión y supervisión de la información económico-financiera de Zugaztel\,
+  M.P.\, S. A.
+DESCRIPTION:ZUGAZTEL\, M. P.\, S. A.\n33.750 € sin IVA\nSolo hay 5 contr
+ atos parecidos en los dos últimos años. No sabemos cuántas empresas sue
+ len presentarse.\nComprueba el plazo en el anuncio oficial\, porque puede 
+ cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conten
+ idos/anuncio_contratacion/expgebizkaia3772724/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3772724/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

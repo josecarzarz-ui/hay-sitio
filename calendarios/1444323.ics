@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1444323@hay-sitio
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (23:59): Servicio de puesta a disposición de personal eventu
+ al para cubrir las necesidades temporales y puntuales del Museo
+DESCRIPTION:Fundación Museo de Bellas Artes de Bilbao\n139.000 € sin IV
+ A\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anuncio oficia
+ l\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-k
+ peperfi/es/contenidos/anuncio_contratacion/expjaso777024/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso777024/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1443218@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Plazo (23:59): Contratación de los servicios para el desarrollo de
+  la nueva web corporativa para NEIKER\, S.A.
+DESCRIPTION:NEIKER\, Instituto Vasco de Investigación y Desarrollo Agrario
+ \, S.A.\n55.000 € sin IVA\nSuelen presentarse 3 empresas.\nComprueba el
+  plazo en el anuncio oficial\, porque puede cambiar.\nhttps://www.contrata
+ cion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expj
+ aso770245/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770245/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

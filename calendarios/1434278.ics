@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1434278@hay-sitio
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Plazo (10:00): Servicios de revisión del Plan Territorial Sectoria
+ l Agroforestal de la CAPV.
+DESCRIPTION:HAZI Desarrollo Rural Litoral y Alimentario\n301.653 € sin I
+ VA\nSuelen presentarse 3 empresas.\nComprueba el plazo en el anuncio ofici
+ al\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-
+ kpeperfi/es/contenidos/anuncio_contratacion/expjaso771552/es_doc/index.htm
+ l
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771552/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

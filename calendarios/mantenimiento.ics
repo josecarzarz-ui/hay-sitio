@@ -1,0 +1,278 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio: Reparaciones\, instalaciones y obras
+BEGIN:VEVENT
+UID:1442325@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Plazo (12:00): Servicio de mantenimiento de equipos de electromedic
+ ina de los centros de Osakidetza ubicados en el área de salud de Gipuzkoa
+DESCRIPTION:OSAKIDETZA - Servicio Vasco de Salud\n30.138.382 € sin IVA\n
+ Suele presentarse 1 empresa.\nComprueba el plazo en el anuncio oficial\, p
+ orque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeper
+ fi/es/contenidos/anuncio_contratacion/exposakisap2025002061/es_doc/index.h
+ tml
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/exposakisap2025002061/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1446176@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (23:59): Servicios de reparación\, tapizado y otros servicio
+ s de mantenimiento de los asientos y respaldos de la flota de autobuses y 
+ microbuses de COMPAÑÍA DEL TRANVÍA DE SAN SEBASTIÁN\, SOCIEDAD ANÓNIM
+ A UNIPERSONAL
+DESCRIPTION:Compañía del Tranvía de San Sebastián\, S.A.U.\n22.959 €
+  sin IVA\nSuele presentarse 1 empresa.\nComprueba el plazo en el anuncio o
+ ficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkp
+ e00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776878/es_doc/index
+ .html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776878/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442249@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (23:59): mantenimiento de las calderas y de las instalaciones
+  de calefacción y ACS de los edificios del ayuntamiento de Orio
+DESCRIPTION:Ayuntamiento de Orio\n14.580 € sin IVA\nSuele presentarse 1 
+ empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.
+ \nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anu
+ ncio_contratacion/expjaso776942/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776942/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442552@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (23:59): Mantenimiento de las instalaciones de protección co
+ ntra incendios en los edificios e instalaciones del Ayuntamiento de Orio
+DESCRIPTION:Ayuntamiento de Orio\n17.100 € sin IVA\nSuelen presentarse 1
+  o 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede ca
+ mbiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenid
+ os/anuncio_contratacion/expjaso776975/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776975/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1434671@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (23:59): Servicio de mantenimiento\, conservación\, reparaci
+ ón\, montaje y ampliación de las instalaciones de regulación del trafic
+ o en Errenteria.
+DESCRIPTION:Ayuntamiento de Errenteria\n99.174 € sin IVA\nSuelen present
+ arse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede 
+ cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conten
+ idos/anuncio_contratacion/expjaso771669/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771669/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1434669@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (14:00): Servicio de mantenimiento\, conservación y mejora d
+ el alumbrado público en Vitoria-Gasteiz
+DESCRIPTION:Ayuntamiento de Vitoria-Gasteiz\n687.603 € sin IVA\nSuelen p
+ resentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque 
+ puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/
+ contenidos/anuncio_contratacion/expjaso770323/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770323/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442543@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Plazo (18:00): Obra de ejecución de huertos urbanos en San Miguel 
+ de Basauri.
+DESCRIPTION:Ayuntamiento de Basauri\n613.196 € sin IVA\nSuelen presentar
+ se 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede ca
+ mbiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenid
+ os/anuncio_contratacion/expjaso770338/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770338/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1436518@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Plazo (12:00): Servicio de mantenimiento\, conservación y reparaci
+ ón integral de los inmuebles\, equipos e instalaciones titularidad de Azp
+ iegiturak con ejecución de obra y coordinación de gremios
+DESCRIPTION:AZPIEGITURAK\, S.A.M.P.\n1.010.367 € sin IVA\nSuelen present
+ arse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede 
+ cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conten
+ idos/anuncio_contratacion/expgebizkaia3773668/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3773668/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442284@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (13:00): Servicio de mantenimiento de los sistemas seguridad 
+ electrónica del Consorcio de Aguas de Bilbao Bizkaia
+DESCRIPTION:Consorcio de Aguas Bilbao Bizkaia\n331.500 € sin IVA\nSuelen
+  presentarse 2 o 3 empresas.\nComprueba el plazo en el anuncio oficial\, p
+ orque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeper
+ fi/es/contenidos/anuncio_contratacion/expjaso769379/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso769379/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1439738@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (14:00): "Mantenimiento de los equipos de aire acondicionado 
+ de las estaciones fijas y móviles y del almacén de la Red de Control de 
+ la Calidad del Aire de la CAPV”.
+DESCRIPTION:Gobierno Vasco\n20.500 € sin IVA\nSuelen presentarse 2 empre
+ sas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nht
+ tps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio
+ _contratacion/expjaso767665/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso767665/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1441020@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (12:00): El objeto de este contrato es el servicio de manteni
+ miento integral de los edificios e instalaciones de Bilbao Bizkaia Museoak
+DESCRIPTION:Bilbao Bizkaia Museoak\, SL\n128.888 € sin IVA\nSuelen prese
+ ntarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque pued
+ e cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/cont
+ enidos/anuncio_contratacion/expjaso766648/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso766648/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1433334@hay-sitio
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (23:59): Mantenimiento integral con garantía total del edifi
+ cio e instalaciones de muxikebarri y la musika eskola de algorta
+DESCRIPTION:ORGANISMO AUTONOMO LOCAL GETXO KULTURA\n591.079 € sin IVA\nS
+ uelen presentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, 
+ porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpepe
+ rfi/es/contenidos/anuncio_contratacion/expgegetxo2001521/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgegetxo2001521/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1434721@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Plazo (13:00): Servicio de mantenimiento preventivo\, correctivo y 
+ técnico legal de los aparatos elevadores existentes en los edificios de l
+ a OSI Debabarrena
+DESCRIPTION:OSAKIDETZA - Servicio Vasco de Salud\n136.800 € sin IVA\nSue
+ len presentarse 2 o 3 empresas.\nComprueba el plazo en el anuncio oficial\
+ , porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpe
+ perfi/es/contenidos/anuncio_contratacion/exposakisap2026002405/es_doc/inde
+ x.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/exposakisap2026002405/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1439586@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Plazo (14:00): Instalación y explotación de una red de estaciones
+  de recarga ultrarrápida para vehículos eléctricos en las autopistas AP
+ -1/AP-8 en su tramo guipuzcoano.
+DESCRIPTION:BIDEGI Agencia Guipuzcoana de Infraestructuras\n7.385.120 € 
+ sin IVA\nSolo hay 3 contratos parecidos en los dos últimos años. No sabe
+ mos cuántas empresas suelen presentarse.\nComprueba el plazo en el anunci
+ o oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/we
+ bkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso754961/es_doc/in
+ dex.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso754961/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1439867@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Plazo (14:00): Sustitución de la carpintería exterior de la Casa 
+ Consistorial
+DESCRIPTION:Ayuntamiento de Ribera Baja\n86.777 € sin IVA\nSolo hay 8 co
+ ntratos parecidos en los dos últimos años. No sabemos cuántas empresas 
+ suelen presentarse.\nComprueba el plazo en el anuncio oficial\, porque pue
+ de cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/con
+ tenidos/anuncio_contratacion/expjaso776759/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776759/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442312@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (09:00): Mantenimiento de las Instalaciones de climatización
+ \, ventilación y deshumectación del Ayuntamiento de Orio
+DESCRIPTION:Ayuntamiento de Orio\n9436 € sin IVA\nSolo hay 1 contrato pa
+ recido en los dos últimos años. No sabemos cuántas empresas suelen pres
+ entarse.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.
+ \nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anu
+ ncio_contratacion/expjaso776947/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776947/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1433884@hay-sitio
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo (12:00): Adquisición y mantenimiento de sillas de trabajo t
+ écnicas para los puestos de trabajo de Ihobe
+DESCRIPTION:Sociedad Pública de Gestión Ambiental\, IHOBE\, S.A.\n56.000
+  € sin IVA\nSolo hay 3 contratos parecidos en los dos últimos años. N
+ o sabemos cuántas empresas suelen presentarse.\nComprueba el plazo en el 
+ anuncio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.
+ eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770249/es_
+ doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770249/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

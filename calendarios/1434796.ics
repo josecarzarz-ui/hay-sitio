@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1434796@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Plazo (12:00): Redacción estudio de detalle\, proyecto de ejecuci
+ ón\, dirección facultativa y coordinación de seguridad y salud del Nuev
+ o Centro de Alta Resolución de Durango
+DESCRIPTION:OSAKIDETZA - Servicio Vasco de Salud\n1.621.300 € sin IVA\nS
+ uelen presentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, 
+ porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpepe
+ rfi/es/contenidos/anuncio_contratacion/exposakisap2026001808/es_doc/index.
+ html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/exposakisap2026001808/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

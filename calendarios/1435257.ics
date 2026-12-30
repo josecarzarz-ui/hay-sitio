@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1435257@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Plazo (12:00): El objeto del contrato es la prestación de servicio
+ s de asesoramiento y asistencia técnica para la promoción del euskera en
+  el sector comercial de la Comunidad Autónoma de Euskadi\, en el marco de
+  la estrategia «LANera»\, para su desarrollo durante el periodo 2027-202
+ 9.
+DESCRIPTION:Gobierno Vasco\n1.487.603 € sin IVA\nSuelen presentarse 2 o 
+ 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cambi
+ ar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/
+ anuncio_contratacion/expjaso770251/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770251/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

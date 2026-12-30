@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1419783@hay-sitio
+DTSTAMP:20261117T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (23:59): Concurso de ideas con intervención de jurado de los
+  trabajos de redacción del proyecto de ampliación del cementerio de Orio
+DESCRIPTION:Ayuntamiento de Orio\n57.851 € sin IVA\nSuelen presentarse 3
+  empresas.\nComprueba el plazo en el anuncio oficial\, porque puede cambia
+ r.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/a
+ nuncio_contratacion/expjaso763667/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso763667/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

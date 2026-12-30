@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1443750@hay-sitio
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Plazo (23:59): Servicio de despliegue y operación de un centro de 
+ operaciones de seguridad (SOC) para Cyberzaintza
+DESCRIPTION:Agencia Vasca de Ciberseguridad (Cyberzaintza)\n1.032.800 € 
+ sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anuncio 
+ oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webk
+ pe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776754/es_doc/inde
+ x.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776754/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

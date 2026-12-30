@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1435642@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Plazo (18:00): Servicios de dirección facultativa de las obras\, d
+ e coordinación de seguridad y salud de las mismas y de la ejecución del 
+ control de calidad de las obras de la primera fase del proyecto de ascenso
+ res urbanos para el barrio de Gorostiza de Arrasate (en 3 lotes).\,
+DESCRIPTION:Ayuntamiento de Arrasate/Mondragón\n82.166 € sin IVA\nSuele
+ n presentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, porq
+ ue puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/
+ es/contenidos/anuncio_contratacion/expjaso771833/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771833/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1440111@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Plazo (09:00): Servicios de dirección facultativa y coordinación 
+ de seguridad y salud de las obras de modificación del Laboratorio de Inve
+ stigación de Sistemas Energéticos para Vehículos Eléctricos\, ubicado 
+ en la parcela 2A-3 del Complejo AIC en Boroa (Amorebieta-Etxano\, Bizkaia)
+  (EXP.AIC.2026.OBR.01)
+DESCRIPTION:Fundación AIC Automotive Intelligence Center\n94.964 € sin 
+ IVA\nSuelen presentarse 3 empresas.\nComprueba el plazo en el anuncio ofic
+ ial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00
+ -kpeperfi/es/contenidos/anuncio_contratacion/expjaso776778/es_doc/index.ht
+ ml
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776778/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

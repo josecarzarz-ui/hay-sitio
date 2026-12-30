@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1432040@hay-sitio
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (14:00): Servicio de diseño\, coordinación y dinamización 
+ de acciones para la mejora de la comercialización de los productos agroec
+ ológicos de basaldea y otras productoras del territorio
+DESCRIPTION:Ayuntamiento de Vitoria-Gasteiz\n57.500 € sin IVA\nSuelen pr
+ esentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque p
+ uede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/c
+ ontenidos/anuncio_contratacion/expjaso770252/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770252/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

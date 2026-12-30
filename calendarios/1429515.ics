@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1429515@hay-sitio
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Plazo (12:00): Servicio de recogida selectiva\, transporte y tratam
+ iento de residuos de madera generados en las actividades económicas de lo
+ s municipios de Astigarraga\, Hernani\, Oiartzun y Usurbil
+DESCRIPTION:Garbitania Zero Zabor S.L.\n491.431 € sin IVA\nSuele present
+ arse 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede c
+ ambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conteni
+ dos/anuncio_contratacion/expjaso768009/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso768009/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

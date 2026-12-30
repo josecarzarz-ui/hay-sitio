@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1440058@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Plazo (14:00): Servicio de monitorización de seguridad (SIEMaaS + 
+ SOC gestionado) del Parlamento Vasco
+DESCRIPTION:Parlamento Vasco\n198.348 € sin IVA\nSuele presentarse 1 emp
+ resa.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nh
+ ttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunci
+ o_contratacion/expjaso771677/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771677/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

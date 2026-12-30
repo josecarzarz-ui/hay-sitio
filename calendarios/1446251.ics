@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1446251@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Plazo (10:00): Servicios de redacción de los proyectos de ejecuci
+ ón y de actividad\, dirección facultativa y coordinación de seguridad y
+  salud durante las obras del Centro Tecnológico para la Industria Láctea
+  de Euskadi (EEZT) en Markina-Xemein (Bizkaia)\, mediante metodología BIM
+ .
+DESCRIPTION:HAZI Desarrollo Rural Litoral y Alimentario\n160.000 € sin I
+ VA\nSuelen presentarse 3 empresas.\nComprueba el plazo en el anuncio ofici
+ al\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-
+ kpeperfi/es/contenidos/anuncio_contratacion/expjaso777072/es_doc/index.htm
+ l
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso777072/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1440809@hay-sitio
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (12:00): Contrato de servicios de asistencia técnica para la
+  elaboración de la Estrategia Integral contra la Violencia hacia la Infan
+ cia y la Adolescencia prevista en el artículo 128 de la Ley 2/2024\, de I
+ nfancia y Adolescencia
+DESCRIPTION:Gobierno Vasco\n100.000 € sin IVA\nSuelen presentarse 3 empr
+ esas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nh
+ ttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anunci
+ o_contratacion/expjaso771826/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771826/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

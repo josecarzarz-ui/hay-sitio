@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1439793@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Plazo (23:59): Servicio de creación\, diseño\, maquetación y pub
+ licación de páginas y aplicaciones web\, gestión de contenidos\, multim
+ edia y análisis de Hardware y Software en entorno WEB
+DESCRIPTION:DonostiaTIK\n140.496 € sin IVA\nSuelen presentarse 3 empresa
+ s.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhttp
+ s://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_c
+ ontratacion/expjaso768734/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso768734/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

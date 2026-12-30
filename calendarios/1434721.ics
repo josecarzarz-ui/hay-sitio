@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1434721@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Plazo (13:00): Servicio de mantenimiento preventivo\, correctivo y 
+ técnico legal de los aparatos elevadores existentes en los edificios de l
+ a OSI Debabarrena
+DESCRIPTION:OSAKIDETZA - Servicio Vasco de Salud\n136.800 € sin IVA\nSue
+ len presentarse 2 o 3 empresas.\nComprueba el plazo en el anuncio oficial\
+ , porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpe
+ perfi/es/contenidos/anuncio_contratacion/exposakisap2026002405/es_doc/inde
+ x.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/exposakisap2026002405/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

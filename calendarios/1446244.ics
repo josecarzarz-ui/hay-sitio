@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1446244@hay-sitio
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Plazo (14:00): Servicio de actualización\, mantenimiento y soporte
+  del sistema integrado de gestión bibliotecaria Koha y del catálogo de d
+ escubrimiento VuFind de la Biblioteca y Centro de Documentación de Artium
+  Museoa\, Museo de Arte Contemporáneo del País Vasco
+DESCRIPTION:Fundación Artium de Álava\n41.500 € sin IVA\nSuelen presen
+ tarse 2 o 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque p
+ uede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/c
+ ontenidos/anuncio_contratacion/expjaso774018/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso774018/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

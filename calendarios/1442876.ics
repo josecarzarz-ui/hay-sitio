@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442876@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Plazo (13:00): Contratación de OPC (organizador profesional de con
+ gresos) para la organización del 14.º Congreso Mundial de Educación Amb
+ iental WEEC 2028.
+DESCRIPTION:Gobierno Vasco\n1.601.124 € sin IVA\nSuelen presentarse 4 em
+ presas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\
+ nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anun
+ cio_contratacion/expjaso720652/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso720652/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

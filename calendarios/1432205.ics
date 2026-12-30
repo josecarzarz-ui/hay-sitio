@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1432205@hay-sitio
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (12:00): Servicio de atención diurna atartea de Arrasate
+DESCRIPTION:Ayuntamiento de Arrasate/Mondragón\n142.495 € sin IVA\nSuel
+ en presentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, por
+ que puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi
+ /es/contenidos/anuncio_contratacion/expjaso768387/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso768387/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

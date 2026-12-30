@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1432317@hay-sitio
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Plazo (09:00): Prestación de un servicio integral para la gestión
+  material de las pruebas de evaluación de destrezas lingüísticas corres
+ pondientes al alumnado oficial y libre de las Escuelas Oficiales de Idioma
+ s de la Comunidad Autónoma del País Vasco.
+DESCRIPTION:Gobierno Vasco\n90.909 € sin IVA\nSuelen presentarse 3 empre
+ sas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\nht
+ tps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio
+ _contratacion/expjaso770206/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770206/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

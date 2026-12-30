@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1432093@hay-sitio
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (13:00): Contrato de Auditoría del Sistema de Gestión Ambie
+ ntal (EMAS III 1221/2009\, 1505/2017 y 2026/2018) y del Sistema de Gestió
+ n de la Calidad (ISO 9001:2015\, ISO 9001:2026) del Grupo Azpilur
+DESCRIPTION:AZPILUR EUSKADI\, S.A.M.P.\n136.212 € sin IVA\nSuelen presen
+ tarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso770290/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770290/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

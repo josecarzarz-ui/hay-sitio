@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442716@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (12:00): Contratación certificación conforme a Verificació
+ n Información no Financiera Ley 11/2018
+DESCRIPTION:EJIE\, S.A. - Sociedad Informática del Gobierno Vasco\n4000 
+ € sin IVA\nSuelen presentarse 2 empresas.\nComprueba el plazo en el anun
+ cio oficial\, porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/
+ webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776929/es_doc/
+ index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776929/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

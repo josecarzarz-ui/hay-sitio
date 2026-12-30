@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1440048@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (14:00): Licitación del contrato de servicios para la gesti
+ ón de Arratiako Musika Eskola
+DESCRIPTION:Ayuntamiento de Artea\n721.000 € sin IVA\nSuele presentarse 
+ 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cambia
+ r.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/a
+ nuncio_contratacion/expgebizkaia3772242/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3772242/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

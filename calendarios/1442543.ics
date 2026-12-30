@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1442543@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Plazo (18:00): Obra de ejecución de huertos urbanos en San Miguel 
+ de Basauri.
+DESCRIPTION:Ayuntamiento de Basauri\n613.196 € sin IVA\nSuelen presentar
+ se 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede ca
+ mbiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenid
+ os/anuncio_contratacion/expjaso770338/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770338/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

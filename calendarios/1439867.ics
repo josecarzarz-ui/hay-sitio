@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1439867@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Plazo (14:00): Sustitución de la carpintería exterior de la Casa 
+ Consistorial
+DESCRIPTION:Ayuntamiento de Ribera Baja\n86.777 € sin IVA\nSolo hay 8 co
+ ntratos parecidos en los dos últimos años. No sabemos cuántas empresas 
+ suelen presentarse.\nComprueba el plazo en el anuncio oficial\, porque pue
+ de cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/con
+ tenidos/anuncio_contratacion/expjaso776759/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776759/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1437699@hay-sitio
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (12:00): Gestión final de residuos peligrosos depositados po
+ r la ciudadanía en los centros de recogida selectiva (Garbigunes) que dis
+ pone Garbiker M.P. A.B.\, S.A distribuidos por Bizkaia
+DESCRIPTION:GARBIKER\n230.000 € sin IVA\nNo hay contratos parecidos en l
+ os dos últimos años. No sabemos cuántas empresas suelen presentarse.\nC
+ omprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhttps://w
+ ww.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contra
+ tacion/expgebizkaia3769721/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3769721/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

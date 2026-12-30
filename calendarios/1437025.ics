@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1437025@hay-sitio
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Plazo (23:59): Contratación del servicio de mantenimiento y soport
+ e de la infraestructura hardware y renovación de licencias de virtualizac
+ ión del Ayuntamiento de Amorebieta-Etxano\, dividido en dos lotes
+DESCRIPTION:Ayuntamiento de Amorebieta-Etxano\n56.135 € sin IVA\nSuelen 
+ presentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque
+  puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es
+ /contenidos/anuncio_contratacion/expjaso771942/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771942/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

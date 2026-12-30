@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1432306@hay-sitio
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (13:00): Servicio de asesoramiento permanente a la Dirección
+  General en el área laboral y sus relaciones con el Comité de empresa y 
+ las Secciones Sindicales.
+DESCRIPTION:LANTIK\n50.000 € sin IVA\nSuelen presentarse 2 empresas.\nCo
+ mprueba el plazo en el anuncio oficial\, porque puede cambiar.\nhttps://ww
+ w.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contrat
+ acion/expgebizkaia3756396/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3756396/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

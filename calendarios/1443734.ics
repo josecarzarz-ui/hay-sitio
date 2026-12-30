@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio
+BEGIN:VEVENT
+UID:1443734@hay-sitio
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Plazo (12:00): Asistencia técnica en materias relativas a la defen
+ sa de la propiedad pública de terrenos situados en montes demaniales del 
+ Territorio Histórico de Bizkaia.
+DESCRIPTION:Diputación Foral de Bizkaia\n399.600 € sin IVA\nSuelen pres
+ entarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque pue
+ de cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/con
+ tenidos/anuncio_contratacion/expgebizkaia3737096/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expgebizkaia3737096/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

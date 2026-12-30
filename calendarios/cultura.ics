@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio: Cultura\, espectáculos y eventos
+BEGIN:VEVENT
+UID:1439986@hay-sitio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (14:00): Contratación de servicios auxiliares en la puesta e
+ n marcha y seguimiento de los diferentes programas organizados por la Unid
+ ad de Acción Cultural
+DESCRIPTION:Ayuntamiento de Vitoria-Gasteiz\n83.638 € sin IVA\nSuelen pr
+ esentarse 1 o 2 empresas.\nComprueba el plazo en el anuncio oficial\, porq
+ ue puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/
+ es/contenidos/anuncio_contratacion/expjaso774015/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso774015/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1426785@hay-sitio
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Plazo (12:00): Contrato de Rigging
+DESCRIPTION:Bilbao Exhibition Centre\, S.A.\n1.800.000 € sin IVA\nSuelen
+  presentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porqu
+ e puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/e
+ s/contenidos/anuncio_contratacion/expjaso767471/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso767471/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1434672@hay-sitio
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (23:59): Servicios adicionales de gestión audiovisual y esc
+ énico\; y servicios auxiliares adicionales de montaje\, posterior desmont
+ aje y los servicios auxiliares a la programación cultural.
+DESCRIPTION:Ayuntamiento de Errenteria\n171.360 € sin IVA\nSuelen presen
+ tarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede
+  cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/conte
+ nidos/anuncio_contratacion/expjaso771688/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771688/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1419753@hay-sitio
+DTSTAMP:20261117T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Plazo (18:00): Servicio para la organización del concurso de banda
+ s Rockein y Festival MAZ en Basauri.
+DESCRIPTION:Ayuntamiento de Basauri\n231.405 € sin IVA\nSuelen presentar
+ se 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque puede ca
+ mbiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenid
+ os/anuncio_contratacion/expjaso763944/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso763944/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1438732@hay-sitio
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Plazo (13:00): Servicios técnicos para la producción de eventos
+DESCRIPTION:Grupo Euskal Irrati Telebista\n516.468 € sin IVA\nSuelen pre
+ sentarse 2 empresas.\nComprueba el plazo en el anuncio oficial\, porque pu
+ ede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/co
+ ntenidos/anuncio_contratacion/expjaso774016/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso774016/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1432040@hay-sitio
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (14:00): Servicio de diseño\, coordinación y dinamización 
+ de acciones para la mejora de la comercialización de los productos agroec
+ ológicos de basaldea y otras productoras del territorio
+DESCRIPTION:Ayuntamiento de Vitoria-Gasteiz\n57.500 € sin IVA\nSuelen pr
+ esentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, porque p
+ uede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/c
+ ontenidos/anuncio_contratacion/expjaso770252/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso770252/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442876@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Plazo (13:00): Contratación de OPC (organizador profesional de con
+ gresos) para la organización del 14.º Congreso Mundial de Educación Amb
+ iental WEEC 2028.
+DESCRIPTION:Gobierno Vasco\n1.601.124 € sin IVA\nSuelen presentarse 4 em
+ presas.\nComprueba el plazo en el anuncio oficial\, porque puede cambiar.\
+ nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anun
+ cio_contratacion/expjaso720652/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso720652/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hay-sitio//ES
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-WR-CALNAME:Hay sitio: Otros trabajos
+BEGIN:VEVENT
+UID:1442399@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Plazo (14:00): Prestación del servicio de inhumación y exhumació
+ n del cadáver o de los restos mortales en el cementerio municipal a lo la
+ rgo de los 365 días del año.
+DESCRIPTION:Ayuntamiento de Ikaztegieta\n7900 € sin IVA\nSuele presentar
+ se 1 empresa.\nComprueba el plazo en el anuncio oficial\, porque puede cam
+ biar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenido
+ s/anuncio_contratacion/expjaso776955/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso776955/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1435091@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Plazo (13:00): Contrato del servicio integral de gestión de riesgo
+ s de la navegación
+DESCRIPTION:Biscay marine energy platform\, S.A.\n1.294.632 € sin IVA\nS
+ uele presentarse 1 empresa.\nComprueba el plazo en el anuncio oficial\, po
+ rque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperf
+ i/es/contenidos/anuncio_contratacion/expjaso772004/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso772004/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1432002@hay-sitio
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Plazo (10:00): Contrato reservado para la prestación del servicio 
+ de conserjería\, gestión de espacios comunes\, atención a personas resi
+ dentes y mantenimiento básico en varios edificios de alojamientos dotacio
+ nales y viviendas de protección pública gestionados por Alokabide
+DESCRIPTION:ALOKABIDE - Sociedad de Alquiler S.A.\n963.376 € sin IVA\nSu
+ ele presentarse 1 empresa.\nComprueba el plazo en el anuncio oficial\, por
+ que puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi
+ /es/contenidos/anuncio_contratacion/expjaso767595/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso767595/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1442370@hay-sitio
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Plazo (10:00): Servicio de Atención Telefónica y Telemática (Con
+ tact Center)
+DESCRIPTION:ALOKABIDE - Sociedad de Alquiler S.A.\n1.273.090 € sin IVA\n
+ Suelen presentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\,
+  porque puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpep
+ erfi/es/contenidos/anuncio_contratacion/expjaso769803/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso769803/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1435039@hay-sitio
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Plazo (13:00): Servicio de gestión telefónica del Consorcio de Ag
+ uas Bilbao Bizkaia
+DESCRIPTION:Consorcio de Aguas Bilbao Bizkaia\n2.048.000 € sin IVA\nSuel
+ en presentarse 3 empresas.\nComprueba el plazo en el anuncio oficial\, por
+ que puede cambiar.\nhttps://www.contratacion.euskadi.eus/webkpe00-kpeperfi
+ /es/contenidos/anuncio_contratacion/expjaso771795/es_doc/index.html
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso771795/es_doc/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
